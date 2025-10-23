@@ -80,7 +80,6 @@ python web_to_pdf.py --file webs.txt --concurrency 3 --output-dir "./output"
 - `web_to_pdf.py` - 主程序，包含完整的转换逻辑和命令行接口
 - `test_export_master.py` - 单元测试
 - `webs.txt` - 示例URL列表文件
-- `build_exe.py` - 编译脚本，用于将程序打包为可执行文件
 - `requirements.txt` - 项目依赖
 - `.gitignore` - Git忽略规则
 
@@ -120,19 +119,7 @@ python web_to_pdf.py --file webs.txt --concurrency 3 --output-dir "./output"
 
 此项目为学习和使用目的而创建。
 
-## 打包为可执行文件
 
-可以将WebToPDF打包为独立的可执行文件，方便在没有Python环境的机器上运行：
-
-```bash
-# 安装构建依赖
-pip install -r requirements.txt
-
-# 运行构建脚本
-python build_exe.py
-```
-
-构建完成后，会在`dist`目录下生成`WebToPDF.exe`文件。
 
 ## 贡献
 
